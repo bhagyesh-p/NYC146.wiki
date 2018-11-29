@@ -9,3 +9,4 @@ To do:
 3. more data
 4. add the pictures to price divs
 5. fix html bugs
+6. power point
